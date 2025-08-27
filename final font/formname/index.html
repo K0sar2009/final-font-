@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin: 0;
+
+        }
+
+        main {
+            display: flex;
+            flex-direction: row;
+            width: 80%;
+            margin: 0 auto;
+
+        }
+        form{
+            width: 85%;
+        }
+        main>section {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+
+        h1 {
+            text-align: center;
+            font-size: xx-large;
+        }
+
+        form>p {
+            font-size: x-large;
+
+            text-align: center;
+            /* font-size: small; */
+            color: gray;
+        }
+
+
+        
+        input[type=text], input[type=password], input[type=submit] {
+            display: block;
+            padding: 11px;
+            margin: 16px 0px;
+            width: 100%;
+            /* height: 55px; */
+
+        }
+
+        .sub {
+            /* padding: 10px 20px; */
+           /* margin: 30px auto ;  */
+            border: .4px solid black;
+            color: white;
+            background-color: rgb(126, 5, 240);
+            justify-content: center;
+
+        }
+
+        @media(max-width: 700px) {
+            main {
+                display: flex;
+                flex-direction: column-reverse;
+            }
+        }
+
+        div {}
+    </style>
+</head>
+
+<body>
+    <main>
+        <section id="formSection">
+
+
+            <form action="#">
+                <h1> Welcome back </h1>
+
+                <p> create a free acount</p>
+                <label for="edress">Email adress</label>
+                <input type="text" name="edress" class="text" placeholder=" Email adress">
+                <label for="password">password</label>
+                <input type="password" name="password" class="text" placeholder=" password">
+                <label for="rpassword">Repeat password</label>
+                <input type="password" name="rpassword" class="text" placeholder=" Repeat password">
+                <input type="submit" value="sign up" class="sub">
+                <div>
+                    <p> Already have an acount <a href="#"> sing in </a></p>
+
+                </div>
+            </form>
+
+
+        </section>
+        <section>
+            <img src="signup.png" alt="woman" width="100%">
+        </section>
+
+    </main>
+
+</body>
+
+</html>
